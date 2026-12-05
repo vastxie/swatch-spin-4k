@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+out/
+# 体积大的中间产物：从 Release 解压或自己生成
+turntables/*/frames/
+turntables/*/rgba_frames/
+turntables/*/stab/
+turntables/*/qa_*.jpg
+turntables/grade_*_report.json
